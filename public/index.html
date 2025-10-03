@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- <script>
+        var socket = io();
+    </script> -->
+</head>
+
+<body>
+    <h1>Estelle's chat</h1>
+    <div class="usernameDisplay">Your username: </div>
+    <div>
+        <input class="username" type="text">
+    </div>
+    <button class="setUsername">Confirm</button>
+    <h2>Users</h2>
+    <div class="user">Users currently online:</div>
+    <h2>Chat</h2>
+    <div class="chat"></div>
+    <div>
+        <input class="message" type="text">
+    </div>
+    <button class="send">Send Message</button>
+    <script src="app.js"></script>
+</body>
+
+</html>
